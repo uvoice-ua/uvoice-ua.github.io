@@ -125,7 +125,7 @@ window.UVOICE = {
       about: ["Віцепрезидентка U.Voice, раніше — учасниця Міністерства психічного здоров'я та спільноти.", "Заступниця керівниці проєктної команди Київської Міської Молодіжної Ради (ВП НМРУ) — найбільшого молодіжного об'єднання Києва. Створює заходи, які поширюють знання про права молоді, громадський сектор, інклюзивність і фінансову грамотність, а також вибудовують діалог молоді з владою."],
       quote: "And I was like: Boy, does it look like I could care? I couldn't even care — less!", quoteBy: "" },
     { name: "Евеліна",   role: "Секретарка",      group: "Керівництво парламенту", photo: "img/team/t5.jpg", full: "", about: [], quote: "" },
-    { name: "Ксенія",    role: "Керівниця Міністерства психічного здоров'я та спільноти", group: "Міністерства", color: "copper", photo: "img/team/t6.jpg",
+    { name: "Ксенія",    role: "Керівниця Міністерства психічного здоров'я та спільноти", group: "Міністерства", color: "copper", photo: "img/team/t6.jpg?v=2",
       full: "Ксенія Панчук", fio: "Панчук Ксенія Володимирівна", born: "2011-05-19",
       about: ["Міністерка психічного здоров'я та спільноти U.Voice, волонтерка TrendLens.", "Створила власну англомовну спільноту для українських підлітків і молоді та вела speaking club. Організувала кілька власних дебатних турнірів і долучалася до організації міжнародних дебатів."],
       quote: "She doesn't simply try to fit into the existing system. She challenges it, questions everything she believes in, explores the unknown, and eventually leaves behind a positive outcome.", quoteBy: "" },
