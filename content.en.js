@@ -53,7 +53,7 @@ window.UVOICE_EN = {
   ],
 
   team: [
-    { name: "Katia",     role: "Co-founder",     group: "Co-founders",
+    { name: "Kateryna",    role: "Co-founder",     group: "Co-founders",
       full: "Kateryna Mysko", fio: "Kateryna Yevhenivna Mysko", about: ["Co-founder of U.Voice, the First Digital Youth Parliament of Ukraine. She develops youth leadership, represents young people's interests and creates opportunities for them to take an active part in public life.", "Participant of the international programmes YOULEAD and Civic Innovators Fellowship, where she studied the role of civil society and innovative approaches to social challenges."], quote: "Don't limit the future to the frame of today.", quoteBy: "" },
     { name: "Alisa",     role: "Co-founder",     group: "Co-founders",
       full: "Alisa Aheienko", fio: "Alisa Yevhenivna Aheienko", about: ["Co-founder and the first President of U.Voice.", "Former head of the Dnipro branch of the Youth Parliament of Ukraine; worked in the press centre of the Dnipro Youth Council."], quote: "The only limits are the ones you accept.", quoteBy: "" },
