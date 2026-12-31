@@ -80,6 +80,7 @@ window.UVOICE_EN = {
     { title: "SISTERHOOD! On modern feminism",
       time: "A series of 5 online meetings", format: "Online series",
       support: "the U.Voice Ministry of Education", series: [
+        { title: "Closed meeting for the initiative's participants", time: "Google Meet · participants only", text: "The first meeting of the series was held for participants of the SISTERHOOD! initiative only, so there was no public registration." },
         { title: "Fashion as a manifesto", time: "Saturday · 18:00 · Google Meet", text: "Trousers, a short skirt, red lipstick — each of these was once a small revolution. We explored how clothing became a tool in the fight for rights and how style can speak about your freedom today." },
         { title: "Soul Fire: unexpected sides of feminism", time: "Sunday · 18:00 · Google Meet", text: "On women's leadership: its features, challenges and opportunities, women who change the world, the barriers they face, and why women's voices matter in politics, business, education and society." },
         { title: "Women and money", time: "Sunday · 18:00 · Google Meet", text: "Talking about money confidently and without shame: financial literacy, career ambitions and managing your budget — the perfect time before New Year to plan your finances for 2027." },
