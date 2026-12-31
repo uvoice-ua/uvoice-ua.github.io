@@ -25,14 +25,14 @@
     '.nyg .b{transform-box:fill-box;transform-origin:center;animation:nytw 2.6s ease-in-out infinite}' +
     '@keyframes nytw{0%,100%{opacity:1}50%{opacity:.35}}' +
     '.nysnow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:25}' +
-    '.nyb{position:relative;display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:26px;align-items:center;margin:26px 0 0;padding:14px 56px 14px 18px;border-radius:26px;' +
+    '.nyb{position:relative;display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:26px;align-items:center;margin:48px 0 0;padding:14px 56px 14px 18px;border-radius:26px;' +
       'background:linear-gradient(light-dark(#fffdf1,#211c44),light-dark(#fffdf1,#211c44)) padding-box,linear-gradient(120deg,#D4A514,#BC9BE1,#253EC9) border-box;border:2px solid transparent;box-shadow:0 18px 40px light-dark(rgba(121,89,168,.16),rgba(0,0,0,.35));overflow:hidden}' +
     '.nyb img{width:100%;height:auto;display:block}' +
     '.nyb h2{margin:2px 0 6px;font-size:clamp(26px,3.8vw,48px);line-height:1.08;color:light-dark(#253EC9,#cfd8ff)}' +
     '.nyb p{margin:0;color:var(--mute);font-size:18px}' +
     '.nyb .hand{margin-bottom:2px;font-size:1.45em}' +
     '.nyx{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--mute);font-size:20px;line-height:1;cursor:pointer}' +
-    '@media(max-width:600px){.nyb{grid-template-columns:110px minmax(0,1fr);gap:12px;padding:12px 44px 12px 10px;margin-top:18px}.nyb h2{font-size:24px}.nyb p{font-size:14.5px}.nyb .hand{font-size:1.2em}.nyx{top:6px;right:6px;width:32px;height:32px}}';
+    '@media(max-width:600px){.nyb{grid-template-columns:110px minmax(0,1fr);gap:12px;padding:12px 44px 12px 10px;margin-top:38px}.nyb h2{font-size:24px}.nyb p{font-size:14.5px}.nyb .hand{font-size:1.2em}.nyx{top:6px;right:6px;width:32px;height:32px}}';
   document.head.appendChild(css);
 
   function lang() { return document.documentElement.lang === 'en' ? 'en' : 'uk'; }
